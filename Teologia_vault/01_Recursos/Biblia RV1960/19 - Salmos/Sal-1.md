@@ -1,0 +1,27 @@
+# Salmos 1
+
+[[Salmos]] | [[Sal-2 | Salmos 2 →]] 
+
+---
+
+###### v1
+Bienaventurado el varón que no anduvo en consejo de malos, /nNi estuvo en camino de pecadores, /nNi en silla de escarnecedores se ha sentado;
+
+###### v2
+Sino que en la ley de Jehová está su delicia, /nY en su ley medita de día y de noche.
+
+###### v3
+Será como árbol plantado junto a corrientes de aguas, /nQue da su fruto en su tiempo, /nY su hoja no cae; /nY todo lo que hace, prosperará.
+
+###### v4
+No así los malos, /nQue son como el tamo que arrebata el viento.
+
+###### v5
+Por tanto, no se levantarán los malos en el juicio, /nNi los pecadores en la congregación de los justos.
+
+###### v6
+Porque Jehová conoce el camino de los justos; /nMas la senda de los malos perecerá.
+
+---
+
+[[Salmos]] | [[Sal-2 | Salmos 2 →]] 

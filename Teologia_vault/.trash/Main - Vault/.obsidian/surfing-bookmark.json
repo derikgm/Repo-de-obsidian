@@ -1,0 +1,36 @@
+{
+  "bookmarks": [
+    {
+      "id": "-1395094403",
+      "name": "INDIE CROSS - EPISODIO 1 | FANDUB ESPAÑOL LATINO - YouTube",
+      "url": "https://www.youtube.com/watch?v=v237u0ex4Zg",
+      "description": "",
+      "category": [
+        "ROOT"
+      ],
+      "tags": "",
+      "created": 1753365672086,
+      "modified": 1753365672086
+    },
+    {
+      "id": "2014068036",
+      "name": "Obsidian",
+      "url": "https://obsidian.md/",
+      "description": "A awesome note-taking tool",
+      "category": [
+        "ROOT"
+      ],
+      "tags": "",
+      "created": 1672840861051,
+      "modified": 1672840861052
+    }
+  ],
+  "categories": [
+    {
+      "value": "ROOT",
+      "text": "ROOT",
+      "label": "ROOT",
+      "children": []
+    }
+  ]
+}

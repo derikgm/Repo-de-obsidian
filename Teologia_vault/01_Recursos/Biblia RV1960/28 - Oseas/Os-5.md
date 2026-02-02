@@ -1,0 +1,54 @@
+# Oseas 5
+
+[[Os-4 | ← Oseas 4]] | [[Oseas]] | [[Os-6 | Oseas 6 →]] 
+
+---
+
+###### v1
+Sacerdotes, oíd esto, y estad atentos, casa de Israel, y casa del rey, escuchad; porque para vosotros es el juicio, pues habéis sido lazo en Mizpa, y red tendida sobre Tabor.
+
+###### v2
+Y haciendo víctimas han bajado hasta lo profundo; por tanto, yo castigaré a todos ellos.
+
+###### v3
+Yo conozco a Efraín, e Israel no me es desconocido; porque ahora, oh Efraín, te has prostituido, y se ha contaminado Israel.
+
+###### v4
+No piensan en convertirse a su Dios, porque espíritu de fornicación está en medio de ellos, y no conocen a Jehová.
+
+###### v5
+La soberbia de Israel le desmentirá en su cara; Israel y Efraín tropezarán en su pecado, y Judá tropezará también con ellos.
+
+###### v6
+Con sus ovejas y con sus vacas andarán buscando a Jehová, y no le hallarán; se apartó de ellos.
+
+###### v7
+Contra Jehová prevaricaron, porque han engendrado hijos extraños; ahora en un solo mes serán consumidos ellos y sus heredades.
+
+###### v8
+Tocad bocina en Gabaa, trompeta en Ramá: sonad alarma en Bet-avén; tiembla, oh Benjamín.
+
+###### v9
+Efraín será asolado en el día del castigo; en las tribus de Israel hice conocer la verdad.
+
+###### v10
+Los príncipes de Judá fueron como los que traspasan los linderos; derramaré sobre ellos como agua mi ira.
+
+###### v11
+Efraín es vejado, quebrantado en juicio, porque quiso andar en pos de vanidades.
+
+###### v12
+Yo, pues, seré como polilla a Efraín, y como carcoma a la casa de Judá.
+
+###### v13
+Y verá Efraín su enfermedad, y Judá su llaga; irá entonces Efraín a Asiria, y enviará al rey Jareb; mas él no os podrá sanar, ni os curará la llaga.
+
+###### v14
+Porque yo seré como león a Efraín, y como cachorro de león a la casa de Judá; yo, yo arrebataré, y me iré; tomaré, y no habrá quien liberte.
+
+###### v15
+Andaré y volveré a mi lugar, hasta que reconozcan su pecado y busquen mi rostro. En su angustia me buscarán.
+
+---
+
+[[Os-4 | ← Oseas 4]] | [[Oseas]] | [[Os-6 | Oseas 6 →]] 

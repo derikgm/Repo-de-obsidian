@@ -1,0 +1,75 @@
+# Isaías 2
+
+[[Is-1 | ← Isaías 1]] | [[Isaías]] | [[Is-3 | Isaías 3 →]] 
+
+---
+
+###### v1
+Lo que vio Isaías hijo de Amoz acerca de Judá y de Jerusalén.
+
+###### v2
+Acontecerá en lo postrero de los tiempos, que será confirmado el monte de la casa de Jehová como cabeza de los montes, y será exaltado sobre los collados, y correrán a él todas las naciones.
+
+###### v3
+Y vendrán muchos pueblos, y dirán: Venid, y subamos al monte de Jehová, a la casa del Dios de Jacob; y nos enseñará sus caminos, y caminaremos por sus sendas. Porque de Sion saldrá la ley, y de Jerusalén la palabra de Jehová.
+
+###### v4
+Y juzgará entre las naciones, y reprenderá a muchos pueblos; y volverán sus espadas en rejas de arado, y sus lanzas en hoces; no alzará espada nación contra nación, ni se adiestrarán más para la guerra.
+
+###### v5
+Venid, oh casa de Jacob, y caminaremos a la luz de Jehová.
+
+###### v6
+Ciertamente tú has dejado tu pueblo, la casa de Jacob, porque están llenos de costumbres traídas del oriente, y de agoreros, como los filisteos; y pactan con hijos de extranjeros.
+
+###### v7
+Su tierra está llena de plata y oro, sus tesoros no tienen fin. También está su tierra llena de caballos, y sus carros son innumerables.
+
+###### v8
+Además su tierra está llena de ídolos, y se han arrodillado ante la obra de sus manos y ante lo que fabricaron sus dedos.
+
+###### v9
+Y se ha inclinado el hombre, y el varón se ha humillado; por tanto, no los perdones.
+
+###### v10
+Métete en la peña, escóndete en el polvo, de la presencia temible de Jehová, y del resplandor de su majestad.
+
+###### v11
+La altivez de los ojos del hombre será abatida, y la soberbia de los hombres será humillada; y Jehová solo será exaltado en aquel día.
+
+###### v12
+Porque día de Jehová de los ejércitos vendrá sobre todo soberbio y altivo, sobre todo enaltecido, y será abatido;
+
+###### v13
+sobre todos los cedros del Líbano altos y erguidos, y sobre todas las encinas de Basán;
+
+###### v14
+sobre todos los montes altos, y sobre todos los collados elevados;
+
+###### v15
+sobre toda torre alta, y sobre todo muro fuerte;
+
+###### v16
+sobre todas las naves de Tarsis, y sobre todas las pinturas preciadas.
+
+###### v17
+La altivez del hombre será abatida, y la soberbia de los hombres será humillada; y solo Jehová será exaltado en aquel día.
+
+###### v18
+Y quitará totalmente los ídolos.
+
+###### v19
+Y se meterán en las cavernas de las peñas y en las aberturas de la tierra, por la presencia temible de Jehová, y por el resplandor de su majestad, cuando él se levante para castigar la tierra.
+
+###### v20
+Aquel día arrojará el hombre a los topos y murciélagos sus ídolos de plata y sus ídolos de oro, que le hicieron para que adorase,
+
+###### v21
+y se meterá en las hendiduras de las rocas y en las cavernas de las peñas, por la presencia formidable de Jehová, y por el resplandor de su majestad, cuando se levante para castigar la tierra.
+
+###### v22
+Dejaos del hombre, cuyo aliento está en su nariz; porque ¿de qué es él estimado?
+
+---
+
+[[Is-1 | ← Isaías 1]] | [[Isaías]] | [[Is-3 | Isaías 3 →]] 

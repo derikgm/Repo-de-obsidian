@@ -1,0 +1,1 @@
+- [x] La confesión escocesa esta completa, lo que le faltaría seria los vínculos con la biblia

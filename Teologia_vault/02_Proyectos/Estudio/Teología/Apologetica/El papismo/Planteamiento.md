@@ -1,0 +1,1 @@
+Mateo 16:18 corona a Pedro como en quien se funda la iglesia, siendo está, fundada por Pedro, quien fallece en Roma, dejando sucesores de su legado en dicho lugar. Y es ahí en el ministerio petrino, donde el sumo pontífice romano goza de ese privilegio sobre el cristianismo.

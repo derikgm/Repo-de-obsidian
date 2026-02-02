@@ -1,0 +1,2 @@
+La ciencia es un sistema organizado de conocimiento que busca entender el mundo natural a través de la observación, la experimentación y el razonamiento lógico. Se basa en métodos científicos que incluyen la formulación de hipótesis, la recolección de datos y la verificación a través de pruebas empíricas. La ciencia abarca diversas disciplinas, como la física, la biología, la química y las ciencias sociales, y se caracteriza por su enfoque crítico y su disposición a revisar teorías a medida que se obtienen nuevos datos.
+

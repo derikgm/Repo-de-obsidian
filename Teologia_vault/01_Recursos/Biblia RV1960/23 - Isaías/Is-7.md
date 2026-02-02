@@ -1,0 +1,84 @@
+# Isaías 7
+
+[[Is-6 | ← Isaías 6]] | [[Isaías]] | [[Is-8 | Isaías 8 →]] 
+
+---
+
+###### v1
+Aconteció en los días de Acaz hijo de Jotam, hijo de Uzías, rey de Judá, que Rezín rey de Siria y Peka hijo de Remalías, rey de Israel, subieron contra Jerusalén para combatirla; pero no la pudieron tomar.
+
+###### v2
+Y vino la nueva a la casa de David, diciendo: Siria se ha confederado con Efraín. Y se le estremeció el corazón, y el corazón de su pueblo, como se estremecen los árboles del monte a causa del viento.
+
+###### v3
+Entonces dijo Jehová a Isaías: Sal ahora al encuentro de Acaz, tú, y Sear-jasub tu hijo, al extremo del acueducto del estanque de arriba, en el camino de la heredad del Lavador,
+
+###### v4
+y dile: Guarda, y repósate; no temas, ni se turbe tu corazón a causa de estos dos cabos de tizón que humean, por el ardor de la ira de Rezín y de Siria, y del hijo de Remalías.
+
+###### v5
+Ha acordado maligno consejo contra ti el sirio, con Efraín y con el hijo de Remalías, diciendo:
+
+###### v6
+Vamos contra Judá y aterroricémosla, y repartámosla entre nosotros, y pongamos en medio de ella por rey al hijo de Tabeel.
+
+###### v7
+Por tanto, Jehová el Señor dice así: No subsistirá, ni será.
+
+###### v8
+Porque la cabeza de Siria es Damasco, y la cabeza de Damasco, Rezín; y dentro de sesenta y cinco años Efraín será quebrantado hasta dejar de ser pueblo.
+
+###### v9
+Y la cabeza de Efraín es Samaria, y la cabeza de Samaria el hijo de Remalías. Si vosotros no creyereis, de cierto no permaneceréis.
+
+###### v10
+Habló también Jehová a Acaz, diciendo:
+
+###### v11
+Pide para ti señal de Jehová tu Dios, demandándola ya sea de abajo en lo profundo, o de arriba en lo alto.
+
+###### v12
+Y respondió Acaz: No pediré, y no tentaré a Jehová.
+
+###### v13
+Dijo entonces Isaías: Oíd ahora, casa de David.  ¿Os es poco el ser molestos a los hombres, sino que también lo seáis a mi Dios?
+
+###### v14
+Por tanto, el Señor mismo os dará señal: He aquí que la virgen concebirá, y dará a luz un hijo, y llamará su nombre Emanuel.
+
+###### v15
+Comerá mantequilla y miel, hasta que sepa desechar lo malo y escoger lo bueno.
+
+###### v16
+Porque antes que el niño sepa desechar lo malo y escoger lo bueno, la tierra de los dos reyes que tú temes será abandonada.
+
+###### v17
+Jehová hará venir sobre ti, sobre tu pueblo y sobre la casa de tu padre, días cuales nunca vinieron desde el día que Efraín se apartó de Judá, esto es, al rey de Asiria.
+
+###### v18
+Y acontecerá que aquel día silbará Jehová a la mosca que está en el fin de los ríos de Egipto, y a la abeja que está en la tierra de Asiria;
+
+###### v19
+y vendrán y acamparán todos en los valles desiertos, y en las cavernas de las piedras, y en todos los zarzales, y en todas las matas.
+
+###### v20
+En aquel día el Señor raerá con navaja alquilada, con los que habitan al otro lado del río, esto es, con el rey de Asiria, cabeza y pelo de los pies, y aun la barba también quitará.
+
+###### v21
+Acontecerá en aquel tiempo, que criará un hombre una vaca y dos ovejas;
+
+###### v22
+y a causa de la abundancia de leche que darán, comerá mantequilla; ciertamente mantequilla y miel comerá el que quede en medio de la tierra.
+
+###### v23
+Acontecerá también en aquel tiempo, que el lugar donde había mil vides que valían mil siclos de plata, será para espinos y cardos.
+
+###### v24
+Con saetas y arco irán allá, porque toda la tierra será espinos y cardos.
+
+###### v25
+Y a todos los montes que se cavaban con azada, no llegarán allá por el temor de los espinos y de los cardos, sino que serán para pasto de bueyes y para ser hollados de los ganados.
+
+---
+
+[[Is-6 | ← Isaías 6]] | [[Isaías]] | [[Is-8 | Isaías 8 →]] 

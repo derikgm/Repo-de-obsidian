@@ -1,0 +1,48 @@
+# Isaías 6
+
+[[Is-5 | ← Isaías 5]] | [[Isaías]] | [[Is-7 | Isaías 7 →]] 
+
+---
+
+###### v1
+En el año que murió el rey Uzías vi yo al Señor sentado sobre un trono alto y sublime, y sus faldas llenaban el templo.
+
+###### v2
+Por encima de él había serafines; cada uno tenía seis alas; con dos cubrían sus rostros, con dos cubrían sus pies, y con dos volaban.
+
+###### v3
+Y el uno al otro daba voces, diciendo: Santo, santo, santo, Jehová de los ejércitos; toda la tierra está llena de su gloria.
+
+###### v4
+Y los quiciales de las puertas se estremecieron con la voz del que clamaba, y la casa se llenó de humo.
+
+###### v5
+Entonces dije:  ¡Ay de mí! que soy muerto; porque siendo hombre inmundo de labios, y habitando en medio de pueblo que tiene labios inmundos, han visto mis ojos al Rey, Jehová de los ejércitos.
+
+###### v6
+Y voló hacia mí uno de los serafines, teniendo en su mano un carbón encendido, tomado del altar con unas tenazas;
+
+###### v7
+y tocando con él sobre mi boca, dijo: He aquí que esto tocó tus labios, y es quitada tu culpa, y limpio tu pecado.
+
+###### v8
+Después oí la voz del Señor, que decía:  ¿A quién enviaré, y quién irá por nosotros? Entonces respondí yo: Heme aquí, envíame a mí.
+
+###### v9
+Y dijo: Anda, y di a este pueblo: Oíd bien, y no entendáis; ved por cierto, mas no comprendáis.
+
+###### v10
+Engruesa el corazón de este pueblo, y agrava sus oídos, y ciega sus ojos, para que no vea con sus ojos, ni oiga con sus oídos, ni su corazón entienda, ni se convierta, y haya para él sanidad.
+
+###### v11
+Y yo dije:  ¿Hasta cuándo, Señor? Y respondió él: Hasta que las ciudades estén asoladas y sin morador, y no haya hombre en las casas, y la tierra esté hecha un desierto;
+
+###### v12
+hasta que Jehová haya echado lejos a los hombres, y multiplicado los lugares abandonados en medio de la tierra.
+
+###### v13
+Y si quedare aún en ella la décima parte, ésta volverá a ser destruida; pero como el roble y la encina, que al ser cortados aún queda el tronco, así será el tronco, la simiente santa.
+
+---
+
+[[Is-5 | ← Isaías 5]] | [[Isaías]] | [[Is-7 | Isaías 7 →]] 

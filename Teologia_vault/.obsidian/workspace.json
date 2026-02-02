@@ -1,0 +1,201 @@
+{
+  "main": {
+    "id": "6b08c53b43c0bf81",
+    "type": "split",
+    "children": [
+      {
+        "id": "2087ee9e1d3a3905",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8d9891010e67fbe4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02_Proyectos/Estudio/Teología/Sistemática/04 - Cristología, clase de FDL.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "04 - Cristología, clase de FDL"
+            }
+          },
+          {
+            "id": "cc48280ac46a615a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01_Recursos/Assets/Bibliografía/Reforma/md/Confesión Escocesa.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Confesión Escocesa"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "205ed0e7a40b3636",
+    "type": "split",
+    "children": [
+      {
+        "id": "d28e591c1abb42e2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4325ff8212fe0e6a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "459b90ca61660aac",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "6e29ffcdc13ee61c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "39251872b199a1b9",
+    "type": "split",
+    "children": [
+      {
+        "id": "5864367b3f433710",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ec5555c7e0d7c999",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "01_Recursos/Assets/Bibliografía/Reforma/md/Confesión Escocesa.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de Confesión Escocesa"
+            }
+          },
+          {
+            "id": "4e453799141c6066",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "01_Recursos/Assets/Bibliografía/Reforma/md/Confesión Escocesa.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de Confesión Escocesa"
+            }
+          },
+          {
+            "id": "3b6f80aed467579e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "75a5de900bb9c360",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "03_Notas variadas/Estudio sobre los 5 puntos del calvinismo.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Estudio sobre los 5 puntos del calvinismo"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "cc48280ac46a615a",
+  "lastOpenFiles": [
+    "02_Proyectos/Estudio/Teología/Sistemática/04 - Cristología, clase de FDL.md",
+    "02_Proyectos/Estudio/Teología/Sistemática/03 - Antropología Bíblica.md",
+    "02_Proyectos/Clases/Teología sistemática/03 Cristología.md",
+    "03_Notas variadas/A estudiar luego.md",
+    "01_Recursos/Biblia RV1960/43 - Juan/Jn-1.md",
+    "01_Recursos/Assets/Bibliografía/Reforma/md/Confesión Bautista de fe de 1689.md",
+    "01_Recursos/Assets/Bibliografía/Reforma/md/Confesión Escocesa.md",
+    "01_Recursos/Assets/Bibliografía/Reforma/md/Confesión Belga.md",
+    "01_Recursos/Assets/Bibliografía/Reforma/md/Confesion de Augsburgo.md",
+    "03_Notas variadas/Estudio sobre los 5 puntos del calvinismo.md"
+  ]
+}

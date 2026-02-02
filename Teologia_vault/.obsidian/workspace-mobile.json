@@ -1,0 +1,192 @@
+{
+  "main": {
+    "id": "4a2c6be84f831179",
+    "type": "split",
+    "children": [
+      {
+        "id": "9648c06618720935",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4aff15b31a9e0b8e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02_Proyectos/Estudio/Teología/Sistemática/04 - Cristología, clase de FDL.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "04 - Cristología, clase de FDL"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "92e35165f70ad639",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "806aa2911c8f859c",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Explorador de archivos"
+        }
+      },
+      {
+        "id": "b97a1c4891116607",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Buscar"
+        }
+      },
+      {
+        "id": "e60ddedb56fe3690",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Etiquetas"
+        }
+      },
+      {
+        "id": "27114447e6481489",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Marcadores"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "4427593992417ae5",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "8a8d027737baf513",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "02_Proyectos/Clases/Física/1_1_2 Ley de Coulomb, Ejercicios.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Enlaces entrantes"
+        }
+      },
+      {
+        "id": "8944da968902f9c0",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Enlaces salientes"
+        }
+      },
+      {
+        "id": "f542a30b7a38e4e8",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Esquema"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "4aff15b31a9e0b8e",
+  "lastOpenFiles": [
+    "02_Proyectos/Estudio/Teología/Apologetica/El papismo/Mapa.canvas",
+    "Esto es una prueba de lo que puedo hacer.md",
+    "02_Proyectos/Estudio/Teología/Sistemática/04 - Cristología, clase de FDL.md",
+    "02_Proyectos/Estudio/Teología/Sistemática/03 - Antropología Bíblica.md",
+    "02_Proyectos/Estudio/Teología/Apologetica/Comentarios contra Sola Scriptura.md",
+    "02_Proyectos/Clases/Teología sistemática/03 Cristología.md",
+    "02_Proyectos/Clases/Teología sistemática/01 Paterologia, introducción.md",
+    "02_Proyectos/Clases/Física/1_1_2 Ley de Coulomb, Ejercicios.md",
+    "02_Proyectos/Clases/Física/1_1_1 Ley de Coulomb, contenido.md",
+    "02_Proyectos/Clases/Física/1_2_1 Capacitores.md",
+    "02_Proyectos/Clases/E.D I/Arboles.md",
+    "02_Proyectos/Clases/Física",
+    "02_Proyectos/Clases/E.D I/Calentamiento.md",
+    "02_Proyectos/Clases/E.D I",
+    "02_Proyectos/Clases/Teología sistemática",
+    "02_Proyectos/Estudio/Biblia/Estudios/E002, completamente purificados.md",
+    "Edificando sobre la roca firme..md",
+    "02_Proyectos/Clases",
+    "Sin título.md",
+    "01_Recursos/Assets/Bibliografía/Tradicion/La Didaché.pdf",
+    "Prueba.md",
+    "02_Proyectos/Estudio/Biblia/Estudios/E004, que es la fe.md",
+    "Matemáticas.md",
+    "01_Recursos/Biblia RV1960/58 - Hebreos/Heb-11.md",
+    "02_Proyectos/Estudio/Reforama - Apologetica/Puntos en los que concordamos reformadores y papistas.md",
+    "02_Proyectos/Estudio/Biblia/Estudios/E001, La vieja orden pasó, ahora es nueva.md",
+    "01_Recursos/Biblia RV1960/43 - Juan/Jn-3.md",
+    "02_Proyectos/Estudio/Biblia/Estudios/E003, El Israel étnico ≠ al nuevo Israel.md",
+    "01_Recursos/Assets/Bibliografía/Roma/Pastor Eaternus.pdf",
+    "02_Proyectos/Estudio/Conceptos.md",
+    "Tabla random.md",
+    "01_Recursos/Assets/Bibliografía/Roma/Fiducia Suplicans.pdf",
+    "01_Recursos/Assets/Bibliografía/Roma/Dei Verbum.pdf",
+    "01_Recursos/Assets/Bibliografía/Tradicion/Agustin/CONTRA LA EPÍSTOLA DE LOS MANIQUEOS A LA QUE  LLAMAN FUNDAMENTOS.md",
+    "01_Recursos/Assets/Regero/Robert L. Plummer - Preguntas y respuestas sobre como Interpretar la Biblia.pdf"
+  ]
+}

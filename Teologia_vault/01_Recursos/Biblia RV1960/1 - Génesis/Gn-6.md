@@ -1,0 +1,75 @@
+# Génesis 6
+
+[[Gn-5 | ← Génesis 5]] | [[Génesis]] | [[Gn-7 | Génesis 7 →]] 
+
+---
+
+###### v1
+Aconteció que cuando comenzaron los hombres a multiplicarse sobre la faz de la tierra, y les nacieron hijas,
+
+###### v2
+que viendo los hijos de Dios que las hijas de los hombres eran hermosas, tomaron para sí mujeres, escogiendo entre todas.
+
+###### v3
+Y dijo Jehová: No contenderá mi espíritu con el hombre para siempre, porque ciertamente él es carne; mas serán sus días ciento veinte años.
+
+###### v4
+Había gigantes en la tierra en aquellos días, y también después que se llegaron los hijos de Dios a las hijas de los hombres, y les engendraron hijos. Estos fueron los valientes que desde la antigüedad fueron varones de renombre.
+
+###### v5
+Y vio Jehová que la maldad de los hombres era mucha en la tierra, y que todo designio de los pensamientos del corazón de ellos era de continuo solamente el mal.
+
+###### v6
+Y se arrepintió Jehová de haber hecho hombre en la tierra, y le dolió en su corazón.
+
+###### v7
+Y dijo Jehová: Raeré de sobre la faz de la tierra a los hombres que he creado, desde el hombre hasta la bestia, y hasta el reptil y las aves del cielo; pues me arrepiento de haberlos hecho.
+
+###### v8
+Pero Noé halló gracia ante los ojos de Jehová.
+
+###### v9
+Estas son las generaciones de Noé: Noé, varón justo, era perfecto en sus generaciones; con Dios caminó Noé.
+
+###### v10
+Y engendró Noé tres hijos: a Sem, a Cam y a Jafet.
+
+###### v11
+Y se corrompió la tierra delante de Dios, y estaba la tierra llena de violencia.
+
+###### v12
+Y miró Dios la tierra, y he aquí que estaba corrompida; porque toda carne había corrompido su camino sobre la tierra.
+
+###### v13
+Dijo, pues, Dios a Noé: He decidido el fin de todo ser, porque la tierra está llena de violencia a causa de ellos; y he aquí que yo los destruiré con la tierra.
+
+###### v14
+Hazte un arca de madera de gofer; harás aposentos en el arca, y la calafatearás con brea por dentro y por fuera.
+
+###### v15
+Y de esta manera la harás: de trescientos codos  la longitud del arca, de cincuenta codos su anchura, y de treinta codos su altura.
+
+###### v16
+Una ventana harás al arca, y la acabarás a un codo  de elevación por la parte de arriba; y pondrás la puerta del arca a su lado; y le harás piso bajo, segundo y tercero.
+
+###### v17
+Y he aquí que yo traigo un diluvio de aguas sobre la tierra, para destruir toda carne en que haya espíritu de vida debajo del cielo; todo lo que hay en la tierra morirá.
+
+###### v18
+Mas estableceré mi pacto contigo, y entrarás en el arca tú, tus hijos, tu mujer, y las mujeres de tus hijos contigo.
+
+###### v19
+Y de todo lo que vive, de toda carne, dos de cada especie meterás en el arca, para que tengan vida contigo; macho y hembra serán.
+
+###### v20
+De las aves según su especie, y de las bestias según su especie, de todo reptil de la tierra según su especie, dos de cada especie entrarán contigo, para que tengan vida.
+
+###### v21
+Y toma contigo de todo alimento que se come, y almacénalo, y servirá de sustento para ti y para ellos.
+
+###### v22
+Y lo hizo así Noé; hizo conforme a todo lo que Dios le mandó.
+
+---
+
+[[Gn-5 | ← Génesis 5]] | [[Génesis]] | [[Gn-7 | Génesis 7 →]] 

@@ -1,0 +1,5 @@
+Nadie se engañe a sí mismo; si alguno entre vosotros se cree sabio en este siglo, hágase ignorante, para que llegue a ser sabio. Porque la sabiduría de este mundo es insensatez para con Dios; pues escrito está: Él prende a los sabios en la astucia de ellos. Y otra vez: El Señor conoce los pensamientos de los sabios, que son vanos (1 Co. 3:18-20).
+
+Del mismo modo, Jesús ora: “Te alabo, Padre, Señor del cielo y de la tierra, porque escondiste estas cosas de los sabios y de los entendidos, y las revelaste a los niños. Sí, Padre, porque así te agradó” (Mt. 11:25-26). Entonces, ¿qué hace a una persona verdaderamente sabia a los ojos de Dios? En el Salmo 119, David nos dice que el sabio tiene un conocimiento profundo y una respuesta obediente a la Palabra de Dios. Dirigiéndose a Dios, el salmista escribe:
+
+Me has hecho más sabio que mis enemigos con tus mandamientos, porque siempre están conmigo. Más que todos mis enseñadores he entendido, porque tus testimonios son mi meditación. Más que los viejos he entendido, porque he guardado tus mandamientos (Sal. 119:98-100).

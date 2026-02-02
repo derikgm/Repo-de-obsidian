@@ -1,0 +1,30 @@
+{
+	"nodes":[
+		{"id":"a9b85a314ae83b0b","type":"group","x":560,"y":160,"width":1120,"height":960,"color":"6","label":"Ciencia"},
+		{"id":"06525cd7a7b3e29b","type":"group","x":-640,"y":0,"width":800,"height":1120,"color":"6","label":"Metateología"},
+		{"id":"a670194a9fcdcdde","type":"file","file":"Estudio/Terminología/Conceptos/Hermeneutica Teologíca.md","x":-460,"y":730,"width":440,"height":280,"color":"4"},
+		{"id":"0e077afa64df47b6","type":"file","file":"Estudio/Terminología/Conceptos/Epistemología Teologica.md","x":-440,"y":160,"width":400,"height":340,"color":"4"},
+		{"id":"66e21f3bd3272f1b","type":"file","file":"Estudio/Terminología/Conceptos/Epistemología.md","x":622,"y":215,"width":363,"height":230,"color":"5"},
+		{"id":"272bcddfe027edf0","type":"file","file":"Estudio/Terminología/Conceptos/Hermeneutica.md","x":622,"y":675,"width":400,"height":400,"color":"5"},
+		{"id":"2d5d61e36f7e8e47","type":"file","file":"Estudio/Terminología/Conceptos/Teología.md","x":-1520,"y":800,"width":440,"height":240,"color":"3"},
+		{"id":"31eb308ebdb40265","type":"file","file":"Estudio/Terminología/Conceptos/Tecnología.md","x":-40,"y":1440,"width":400,"height":280,"color":"4"},
+		{"id":"105bbac225b7eff3","type":"file","file":"Estudio/Terminología/Conceptos/Filosofía.md","x":1195,"y":215,"width":386,"height":251,"color":"5"},
+		{"id":"c18787599aee1e1d","type":"file","file":"Estudio/Terminología/Conceptos/Sociología.md","x":1184,"y":736,"width":376,"height":244,"color":"5"},
+		{"id":"7246c7dd44f87460","type":"file","file":"Estudio/Terminología/Conceptos/Sociedad.md","x":622,"y":2009,"width":400,"height":400,"color":"4"},
+		{"id":"fe87e404611b16c7","type":"file","file":"Estudio/Terminología/Conceptos/Cristianismo.md","x":-840,"y":2009,"width":400,"height":400,"color":"3"}
+	],
+	"edges":[
+		{"id":"a87169227280c3bb","fromNode":"66e21f3bd3272f1b","fromSide":"left","toNode":"0e077afa64df47b6","toSide":"right","label":"Disciplina"},
+		{"id":"34f2b96f7d96d548","fromNode":"272bcddfe027edf0","fromSide":"left","toNode":"a670194a9fcdcdde","toSide":"right","label":"Diciplina"},
+		{"id":"6247828a04b593cb","fromNode":"06525cd7a7b3e29b","fromSide":"left","toNode":"2d5d61e36f7e8e47","toSide":"top","label":"Condiciona"},
+		{"id":"f6cfe797917a0895","fromNode":"105bbac225b7eff3","fromSide":"left","toNode":"272bcddfe027edf0","toSide":"right"},
+		{"id":"462fdda40c86e837","fromNode":"a9b85a314ae83b0b","fromSide":"left","toNode":"06525cd7a7b3e29b","toSide":"right","label":"Aporta"},
+		{"id":"7a0539dc3becb334","fromNode":"2d5d61e36f7e8e47","fromSide":"bottom","toNode":"fe87e404611b16c7","toSide":"left","label":"Condiciona"},
+		{"id":"35205298497f3e9c","fromNode":"fe87e404611b16c7","fromSide":"right","toNode":"7246c7dd44f87460","toSide":"left","label":"Influye"},
+		{"id":"db24338f6e3c54a8","fromNode":"7246c7dd44f87460","fromSide":"top","toNode":"a9b85a314ae83b0b","toSide":"bottom","label":"Perfecciona"},
+		{"id":"178696e5f0468005","fromNode":"c18787599aee1e1d","fromSide":"bottom","toNode":"7246c7dd44f87460","toSide":"right","label":"Estudia"},
+		{"id":"1aee617fbb8ea38c","fromNode":"a9b85a314ae83b0b","fromSide":"bottom","toNode":"31eb308ebdb40265","toSide":"right","fromEnd":"arrow","label":"Impulsa"},
+		{"id":"b162aacd539eecff","fromNode":"31eb308ebdb40265","fromSide":"left","toNode":"2d5d61e36f7e8e47","toSide":"right","label":"Apoya"},
+		{"id":"ce08ec787bba01d0","fromNode":"31eb308ebdb40265","fromSide":"bottom","toNode":"7246c7dd44f87460","toSide":"left","label":"Influye"}
+	]
+}

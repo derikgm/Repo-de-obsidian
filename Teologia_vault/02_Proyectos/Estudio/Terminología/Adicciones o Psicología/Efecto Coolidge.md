@@ -1,0 +1,8 @@
+El "efecto Coolidge" es un fenómeno observado en la biología y la psicología que se refiere a la idea de que el interés sexual puede aumentar cuando se introduce una nueva pareja sexual, incluso después de que un individuo haya perdido interés en su pareja habitual. Este efecto se ha estudiado principalmente en animales, pero también se aplica a los humanos.
+
+El nombre "efecto Coolidge" proviene de una anécdota sobre el presidente estadounidense Calvin Coolidge. Se dice que, durante una visita a una granja experimental, él y su esposa observaron un gallo que apareaba a muchas gallinas. Cuando la Sra. Coolidge preguntó si el gallo apareaba a las mismas gallinas todo el tiempo, se le respondió que sí. A lo que ella comentó: "Dile al presidente Coolidge que eso no es suficiente; debe saber que el gallo también aparece a otras gallinas." Esta historia ilustra cómo la novedad puede reavivar el interés sexual.
+
+En términos más amplios, el efecto Coolidge sugiere que la variedad y la novedad en las parejas sexuales pueden aumentar el deseo y la excitación. Esto se relaciona con la idea de que los seres humanos, al igual que otros animales, pueden experimentar una disminución del interés sexual con una pareja familiar, mientras que la introducción de una nueva pareja puede generar un renovado interés y excitación.
+
+Este efecto puede tener implicaciones en las relaciones y en la forma en que las personas abordan su vida sexual, destacando la importancia de la novedad y la variedad en la atracción sexual. Sin embargo, también es importante considerar que las relaciones a largo plazo pueden beneficiarse de otros factores, como la intimidad emocional y la conexión, que no dependen únicamente de la novedad.
+

@@ -1,0 +1,93 @@
+# Hechos 14
+
+[[Hch-13 | ← Hechos 13]] | [[Hechos]] | [[Hch-15 | Hechos 15 →]] 
+
+---
+
+###### v1
+Aconteció en Iconio que entraron juntos en la sinagoga de los judíos, y hablaron de tal manera que creyó una gran multitud de judíos, y asimismo de griegos.
+
+###### v2
+Mas los judíos que no creían excitaron y corrompieron los ánimos de los gentiles contra los hermanos.
+
+###### v3
+Por tanto, se detuvieron allí mucho tiempo, hablando con denuedo, confiados en el Señor, el cual daba testimonio a la palabra de su gracia, concediendo que se hiciesen por las manos de ellos señales y prodigios.
+
+###### v4
+Y la gente de la ciudad estaba dividida: unos estaban con los judíos, y otros con los apóstoles.
+
+###### v5
+Pero cuando los judíos y los gentiles, juntamente con sus gobernantes, se lanzaron a afrentarlos y apedrearlos,
+
+###### v6
+habiéndolo sabido, huyeron a Listra y Derbe, ciudades de Licaonia, y a toda la región circunvecina,
+
+###### v7
+y allí predicaban el evangelio.
+
+###### v8
+Y cierto hombre de Listra estaba sentado, imposibilitado de los pies, cojo de nacimiento, que jamás había andado.
+
+###### v9
+Este oyó hablar a Pablo, el cual, fijando en él sus ojos, y viendo que tenía fe para ser sanado,
+
+###### v10
+dijo a gran voz: Levántate derecho sobre tus pies. Y él saltó, y anduvo.
+
+###### v11
+Entonces la gente, visto lo que Pablo había hecho, alzó la voz, diciendo en lengua licaónica: Dioses bajo la semejanza de hombres han descendido a nosotros.
+
+###### v12
+Y a Bernabé llamaban Júpiter, y a Pablo, Mercurio, porque éste era el que llevaba la palabra.
+
+###### v13
+Y el sacerdote de Júpiter, cuyo templo estaba frente a la ciudad, trajo toros y guirnaldas delante de las puertas, y juntamente con la muchedumbre quería ofrecer sacrificios.
+
+###### v14
+Cuando lo oyeron los apóstoles Bernabé y Pablo, rasgaron sus ropas, y se lanzaron entre la multitud, dando voces
+
+###### v15
+y diciendo: Varones, ¿por qué hacéis esto? Nosotros también somos hombres semejantes a vosotros, que os anunciamos que de estas vanidades os convirtáis al Dios vivo, que hizo el cielo y la tierra, el mar, y todo lo que en ellos hay.
+
+###### v16
+En las edades pasadas él ha dejado a todas las gentes andar en sus propios caminos;
+
+###### v17
+si bien no se dejó a sí mismo sin testimonio, haciendo bien, dándonos lluvias del cielo y tiempos fructíferos, llenando de sustento y de alegría nuestros corazones.
+
+###### v18
+Y diciendo estas cosas, difícilmente lograron impedir que la multitud les ofreciese sacrificio.
+
+###### v19
+Entonces vinieron unos judíos de Antioquía y de Iconio, que persuadieron a la multitud, y habiendo apedreado a Pablo, le arrastraron fuera de la ciudad, pensando que estaba muerto.
+
+###### v20
+Pero rodeándole los discípulos, se levantó y entró en la ciudad; y al día siguiente salió con Bernabé para Derbe.
+
+###### v21
+Y después de anunciar el evangelio a aquella ciudad y de hacer muchos discípulos, volvieron a Listra, a Iconio y a Antioquía,
+
+###### v22
+confirmando los ánimos de los discípulos, exhortándoles a que permaneciesen en la fe, y diciéndoles: Es necesario que a través de muchas tribulaciones entremos en el reino de Dios.
+
+###### v23
+Y constituyeron ancianos en cada iglesia, y habiendo orado con ayunos, los encomendaron al Señor en quien habían creído.
+
+###### v24
+Pasando luego por Pisidia, vinieron a Panfilia.
+
+###### v25
+Y habiendo predicado la palabra en Perge, descendieron a Atalia.
+
+###### v26
+De allí navegaron a Antioquía, desde donde habían sido encomendados a la gracia de Dios para la obra que habían cumplido.
+
+###### v27
+Y habiendo llegado, y reunido a la iglesia, refirieron cuán grandes cosas había hecho Dios con ellos, y cómo había abierto la puerta de la fe a los gentiles.
+
+###### v28
+Y se quedaron allí mucho tiempo con los discípulos.
+
+---
+
+[[Hch-13 | ← Hechos 13]] | [[Hechos]] | [[Hch-15 | Hechos 15 →]] 

@@ -1,0 +1,126 @@
+# Romanos 8
+
+[[Ro-7 | ← Romanos 7]] | [[Romanos]] | [[Ro-9 | Romanos 9 →]] 
+
+---
+
+###### v1
+Ahora, pues, ninguna condenación hay para los que están en Cristo Jesús, los que no andan conforme a la carne, sino conforme al Espíritu.
+
+###### v2
+Porque la ley del Espíritu de vida en Cristo Jesús me ha librado de la ley del pecado y de la muerte.
+
+###### v3
+Porque lo que era imposible para la ley, por cuanto era débil por la carne, Dios, enviando a su Hijo en semejanza de carne de pecado y a causa del pecado, condenó al pecado en la carne;
+
+###### v4
+para que la justicia de la ley se cumpliese en nosotros, que no andamos conforme a la carne, sino conforme al Espíritu.
+
+###### v5
+Porque los que son de la carne piensan en las cosas de la carne; pero los que son del Espíritu, en las cosas del Espíritu.
+
+###### v6
+Porque el ocuparse de la carne es muerte, pero el ocuparse del Espíritu es vida y paz.
+
+###### v7
+Por cuanto los designios de la carne son enemistad contra Dios; porque no se sujetan a la ley de Dios, ni tampoco pueden;
+
+###### v8
+y los que viven según la carne no pueden agradar a Dios.
+
+###### v9
+Mas vosotros no vivís según la carne, sino según el Espíritu, si es que el Espíritu de Dios mora en vosotros. Y si alguno no tiene el Espíritu de Cristo, no es de él.
+
+###### v10
+Pero si Cristo está en vosotros, el cuerpo en verdad está muerto a causa del pecado, mas el espíritu vive a causa de la justicia.
+
+###### v11
+Y si el Espíritu de aquel que levantó de los muertos a Jesús mora en vosotros, el que levantó de los muertos a Cristo Jesús vivificará también vuestros cuerpos mortales por su Espíritu que mora en vosotros.
+
+###### v12
+Así que, hermanos, deudores somos, no a la carne, para que vivamos conforme a la carne;
+
+###### v13
+porque si vivís conforme a la carne, moriréis; mas si por el Espíritu hacéis morir las obras de la carne, viviréis.
+
+###### v14
+Porque todos los que son guiados por el Espíritu de Dios, éstos son hijos de Dios.
+
+###### v15
+Pues no habéis recibido el espíritu de esclavitud para estar otra vez en temor, sino que habéis recibido el espíritu de adopción, por el cual clamamos: ¡Abba, Padre!
+
+###### v16
+El Espíritu mismo da testimonio a nuestro espíritu, de que somos hijos de Dios.
+
+###### v17
+Y si hijos, también herederos; herederos de Dios y coherederos con Cristo, si es que padecemos juntamente con él, para que juntamente con él seamos glorificados.
+
+###### v18
+Pues tengo por cierto que las aflicciones del tiempo presente no son comparables con la gloria venidera que en nosotros ha de manifestarse.
+
+###### v19
+Porque el anhelo ardiente de la creación es el aguardar la manifestación de los hijos de Dios.
+
+###### v20
+Porque la creación fue sujetada a vanidad, no por su propia voluntad, sino por causa del que la sujetó en esperanza;
+
+###### v21
+porque también la creación misma será libertada de la esclavitud de corrupción, a la libertad gloriosa de los hijos de Dios.
+
+###### v22
+Porque sabemos que toda la creación gime a una, y a una está con dolores de parto hasta ahora;
+
+###### v23
+y no sólo ella, sino que también nosotros mismos, que tenemos las primicias del Espíritu, nosotros también gemimos dentro de nosotros mismos, esperando la adopción, la redención de nuestro cuerpo.
+
+###### v24
+Porque en esperanza fuimos salvos; pero la esperanza que se ve, no es esperanza; porque lo que alguno ve, ¿a qué esperarlo?
+
+###### v25
+Pero si esperamos lo que no vemos, con paciencia lo aguardamos.
+
+###### v26
+Y de igual manera el Espíritu nos ayuda en nuestra debilidad; pues qué hemos de pedir como conviene, no lo sabemos, pero el Espíritu mismo intercede por nosotros con gemidos indecibles.
+
+###### v27
+Mas el que escudriña los corazones sabe cuál es la intención del Espíritu, porque conforme a la voluntad de Dios intercede por los santos.
+
+###### v28
+Y sabemos que a los que aman a Dios, todas las cosas les ayudan a bien, esto es, a los que conforme a su propósito son llamados.
+
+###### v29
+Porque a los que antes conoció, también los predestinó para que fuesen hechos conformes a la imagen de su Hijo, para que él sea el primogénito entre muchos hermanos.
+
+###### v30
+Y a los que predestinó, a éstos también llamó; y a los que llamó, a éstos también justificó; y a los que justificó, a éstos también glorificó.
+
+###### v31
+¿Qué, pues, diremos a esto? Si Dios es por nosotros, ¿quién contra nosotros?
+
+###### v32
+El que no escatimó ni a su propio Hijo, sino que lo entregó por todos nosotros, ¿cómo no nos dará también con él todas las cosas?
+
+###### v33
+¿Quién acusará a los escogidos de Dios? Dios es el que justifica.
+
+###### v34
+¿Quién es el que condenará? Cristo es el que murió; más aun, el que también resucitó, el que además está a la diestra de Dios, el que también intercede por nosotros.
+
+###### v35
+¿Quién nos separará del amor de Cristo? ¿Tribulación, o angustia, o persecución, o hambre, o desnudez, o peligro, o espada?
+
+###### v36
+Como está escrito: Por causa de ti somos muertos todo el tiempo; Somos contados como ovejas de matadero.
+
+###### v37
+Antes, en todas estas cosas somos más que vencedores por medio de aquel que nos amó.
+
+###### v38
+Por lo cual estoy seguro de que ni la muerte, ni la vida, ni ángeles, ni principados, ni potestades, ni lo presente, ni lo por venir,
+
+###### v39
+ni lo alto, ni lo profundo, ni ninguna otra cosa creada nos podrá separar del amor de Dios, que es en Cristo Jesús Señor nuestro.
+
+---
+
+[[Ro-7 | ← Romanos 7]] | [[Romanos]] | [[Ro-9 | Romanos 9 →]] 

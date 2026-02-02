@@ -1,0 +1,57 @@
+# Miqueas 6
+
+[[Miq-5 | ← Miqueas 5]] | [[Miqueas]] | [[Miq-7 | Miqueas 7 →]] 
+
+---
+
+###### v1
+Oíd ahora lo que dice Jehová: Levántate, contiende contra los montes, y oigan los collados tu voz.
+
+###### v2
+Oíd, montes, y fuertes cimientos de la tierra, el pleito de Jehová; porque Jehová tiene pleito con su pueblo, y altercará con Israel.
+
+###### v3
+Pueblo mío,  ¿qué te he hecho, o en qué te he molestado? Responde contra mí.
+
+###### v4
+Porque yo te hice subir de la tierra de Egipto, y de la casa de servidumbre te redimí; y envié delante de ti a Moisés, a Aarón y a María.
+
+###### v5
+Pueblo mío, acuérdate ahora qué aconsejó Balac rey de Moab, y qué le respondió Balaam hijo de Beor, desde Sitim hasta Gilgal, para que conozcas las justicias de Jehová.
+
+###### v6
+¿Con qué me presentaré ante Jehová, y adoraré al Dios Altísimo?  ¿Me presentaré ante él con holocaustos, con becerros de un año?
+
+###### v7
+¿Se agradará Jehová de millares de carneros, o de diez mil arroyos de aceite?  ¿Daré mi primogénito por mi rebelión, el fruto de mis entrañas por el pecado de mi alma?
+
+###### v8
+Oh hombre, él te ha declarado lo que es bueno, y qué pide Jehová de ti: solamente hacer justicia, y amar misericordia, y humillarte ante tu Dios.
+
+###### v9
+La voz de Jehová clama a la ciudad; es sabio temer a tu nombre. Prestad atención al castigo, y a quien lo establece.
+
+###### v10
+¿Hay aún en casa del impío tesoros de impiedad, y medida escasa que es detestable?
+
+###### v11
+¿Daré por inocente al que tiene balanza falsa y bolsa de pesas engañosas?
+
+###### v12
+Sus ricos se colmaron de rapiña, y sus moradores hablaron mentira, y su lengua es engañosa en su boca.
+
+###### v13
+Por eso yo también te hice enflaquecer hiriéndote, asolándote por tus pecados.
+
+###### v14
+Comerás, y no te saciarás, y tu abatimiento estará en medio de ti; recogerás, mas no salvarás, y lo que salvares, lo entregaré yo a la espada.
+
+###### v15
+Sembrarás, mas no segarás; pisarás aceitunas, mas no te ungirás con el aceite; y mosto, mas no beberás el vino.
+
+###### v16
+Porque los mandamientos de Omri se han guardado, y toda obra de la casa de Acab; y en los consejos de ellos anduvisteis, para que yo te pusiese en asolamiento, y tus moradores para burla. Llevaréis, por tanto, el oprobio de mi pueblo.
+
+---
+
+[[Miq-5 | ← Miqueas 5]] | [[Miqueas]] | [[Miq-7 | Miqueas 7 →]] 

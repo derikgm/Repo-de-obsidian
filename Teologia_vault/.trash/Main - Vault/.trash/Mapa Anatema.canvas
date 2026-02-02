@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"716a7251f4a7e39e","type":"file","file":"Estudio/Anatema/Que es anatema.md","x":-280,"y":-60,"width":600,"height":540},
+		{"id":"7d1f272036e33c14","type":"file","file":"Estudio/Anatema/Anatema.md","x":40,"y":520,"width":360,"height":320},
+		{"id":"eaeb534ce4e1a5aa","x":-160,"y":1000,"width":280,"height":240,"type":"text","text":"Tabla :)\n\n\n| Una cosa  | Otra cosa |\n| --------- | --------- |\n| 500 fulas |           |\n"}
+	],
+	"edges":[
+		{"id":"8c2e2231c31dd3e1","fromNode":"716a7251f4a7e39e","fromSide":"bottom","toNode":"7d1f272036e33c14","toSide":"left"}
+	]
+}

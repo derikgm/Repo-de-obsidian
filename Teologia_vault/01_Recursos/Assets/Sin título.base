@@ -1,0 +1,9 @@
+views:
+  - type: table
+    name: Tabla
+    filters:
+      and:
+        - file.inFolder("01_Recursos/Assets/Bibliografía")
+    order:
+      - file.name
+      - file.path

@@ -1,0 +1,18 @@
+# Ester 10
+
+[[Est-9 | ← Ester 9]] | [[Ester]] 
+
+---
+
+###### v1
+El rey Asuero impuso tributo sobre la tierra y hasta las costas del mar.
+
+###### v2
+Y todos los hechos de su poder y autoridad, y el relato sobre la grandeza de Mardoqueo, con que el rey le engrandeció, ¿no está escrito en el libro de las crónicas de los reyes de Media y de Persia?
+
+###### v3
+Porque Mardoqueo el judío fue el segundo después del rey Asuero, y grande entre los judíos, y estimado por la multitud de sus hermanos, porque procuró el bienestar de su pueblo y habló paz para todo su linaje.
+
+---
+
+[[Est-9 | ← Ester 9]] | [[Ester]] 

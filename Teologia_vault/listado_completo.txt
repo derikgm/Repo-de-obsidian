@@ -1,0 +1,297 @@
+G:\Main - Vault\.obsidian
+G:\Main - Vault\.trash
+G:\Main - Vault\03_Notas variadas
+G:\Main - Vault\01_Recursos
+G:\Main - Vault\02_Proyectos
+G:\Main - Vault\.obsidian\plugins
+G:\Main - Vault\.obsidian\themes
+G:\Main - Vault\.obsidian\plugins\calendar
+G:\Main - Vault\.obsidian\plugins\dataview
+G:\Main - Vault\.obsidian\plugins\fast-text-color
+G:\Main - Vault\.obsidian\plugins\gslogimaker-my-bible
+G:\Main - Vault\.obsidian\plugins\hover-reveal
+G:\Main - Vault\.obsidian\plugins\language-translator
+G:\Main - Vault\.obsidian\plugins\media-extended
+G:\Main - Vault\.obsidian\plugins\obsidian-bible-linker
+G:\Main - Vault\.obsidian\plugins\obsidian-bible-reference
+G:\Main - Vault\.obsidian\plugins\obsidian-excalidraw-plugin
+G:\Main - Vault\.obsidian\plugins\obsidian-full-calendar
+G:\Main - Vault\.obsidian\plugins\obsidian-git
+G:\Main - Vault\.obsidian\plugins\obsidian42-brat
+G:\Main - Vault\.obsidian\plugins\pdf-plus
+G:\Main - Vault\.obsidian\plugins\pdf-to-markdown-plugin
+G:\Main - Vault\.obsidian\plugins\remotely-save
+G:\Main - Vault\.obsidian\plugins\rss-reader
+G:\Main - Vault\.obsidian\plugins\simple-rss
+G:\Main - Vault\.obsidian\plugins\surfing
+G:\Main - Vault\.obsidian\plugins\table-editor-obsidian
+G:\Main - Vault\.obsidian\plugins\tag-wrangler
+G:\Main - Vault\.obsidian\plugins\gslogimaker-my-bible\.chapters
+G:\Main - Vault\.obsidian\plugins\gslogimaker-my-bible\.mybiblecache
+G:\Main - Vault\.obsidian\themes\Blue Topaz
+G:\Main - Vault\.trash\Chamba--Conceptos
+G:\Main - Vault\.trash\copilot-custom-prompts
+G:\Main - Vault\.trash\My Bible
+G:\Main - Vault\.trash\My Bible 2
+G:\Main - Vault\.trash\Sin nombre
+G:\Main - Vault\.trash\Sin nombre 2
+G:\Main - Vault\.trash\Variado
+G:\Main - Vault\.trash\My Bible\01 GÇnesis
+G:\Main - Vault\.trash\My Bible\02 êxodo
+G:\Main - Vault\.trash\My Bible\03 Lev°tico
+G:\Main - Vault\.trash\My Bible\04 N£meros
+G:\Main - Vault\.trash\My Bible\05 Deuteronomio
+G:\Main - Vault\.trash\My Bible\06 JosuÇ
+G:\Main - Vault\.trash\My Bible\07 Jueces
+G:\Main - Vault\.trash\My Bible\08 Rut
+G:\Main - Vault\.trash\My Bible\09 1 Samuel
+G:\Main - Vault\.trash\My Bible\10 2 Samuel
+G:\Main - Vault\.trash\My Bible\11 1 Reyes
+G:\Main - Vault\.trash\My Bible\12 2 Reyes
+G:\Main - Vault\.trash\My Bible\13 1 Cr¢nicas
+G:\Main - Vault\.trash\My Bible\14 2 Cr¢nicas
+G:\Main - Vault\.trash\My Bible\15 Esdras
+G:\Main - Vault\.trash\My Bible\16 Nehem°as
+G:\Main - Vault\.trash\My Bible\17 Ester
+G:\Main - Vault\.trash\My Bible\18 Job
+G:\Main - Vault\.trash\My Bible\19 Salmos
+G:\Main - Vault\.trash\My Bible\20 Proverbios
+G:\Main - Vault\.trash\My Bible\21 EclesiastÇs
+G:\Main - Vault\.trash\My Bible\22 Cantares
+G:\Main - Vault\.trash\My Bible\23 Isa°as
+G:\Main - Vault\.trash\My Bible\24 Jerem°as
+G:\Main - Vault\.trash\My Bible\25 Lamentaciones
+G:\Main - Vault\.trash\My Bible\26 Ezequiel
+G:\Main - Vault\.trash\My Bible\27 Daniel
+G:\Main - Vault\.trash\My Bible\28 Oseas
+G:\Main - Vault\.trash\My Bible\29 Joel
+G:\Main - Vault\.trash\My Bible\30 Am¢s
+G:\Main - Vault\.trash\My Bible\31 Abd°as
+G:\Main - Vault\.trash\My Bible\32 Jon†s
+G:\Main - Vault\.trash\My Bible\33 Miqueas
+G:\Main - Vault\.trash\My Bible\34 Nahum
+G:\Main - Vault\.trash\My Bible\35 Habacuc
+G:\Main - Vault\.trash\My Bible\36 Sofon°as
+G:\Main - Vault\.trash\My Bible\37 Hageo
+G:\Main - Vault\.trash\My Bible\38 Zacar°as
+G:\Main - Vault\.trash\My Bible\39 Malaqu°as
+G:\Main - Vault\.trash\My Bible\40 Mateo
+G:\Main - Vault\.trash\My Bible\41 Marcos
+G:\Main - Vault\.trash\My Bible\42 Lucas
+G:\Main - Vault\.trash\My Bible\43 Juan
+G:\Main - Vault\.trash\My Bible\44 Hechos
+G:\Main - Vault\.trash\My Bible\45 Romanos
+G:\Main - Vault\.trash\My Bible\46 1 Corintios
+G:\Main - Vault\.trash\My Bible\47 2 Corintios
+G:\Main - Vault\.trash\My Bible\48 G†latas
+G:\Main - Vault\.trash\My Bible\49 Efesios
+G:\Main - Vault\.trash\My Bible\50 Filipenses
+G:\Main - Vault\.trash\My Bible\51 Colosenses
+G:\Main - Vault\.trash\My Bible\52 1 Tesalonicenses
+G:\Main - Vault\.trash\My Bible\53 2 Tesalonicenses
+G:\Main - Vault\.trash\My Bible\54 1 Timoteo
+G:\Main - Vault\.trash\My Bible\55 2 Timoteo
+G:\Main - Vault\.trash\My Bible\56 Tito
+G:\Main - Vault\.trash\My Bible\57 Filem¢n
+G:\Main - Vault\.trash\My Bible\58 Hebreos
+G:\Main - Vault\.trash\My Bible\59 Santiago
+G:\Main - Vault\.trash\My Bible\60 1 Pedro
+G:\Main - Vault\.trash\My Bible\61 2 Pedro
+G:\Main - Vault\.trash\My Bible\62 1 Juan
+G:\Main - Vault\.trash\My Bible\63 2 Juan
+G:\Main - Vault\.trash\My Bible\64 3 Juan
+G:\Main - Vault\.trash\My Bible\65 Judas
+G:\Main - Vault\.trash\My Bible\66 Apocalipsis
+G:\Main - Vault\.trash\My Bible 2\01 GÇnesis
+G:\Main - Vault\.trash\My Bible 2\02 êxodo
+G:\Main - Vault\.trash\My Bible 2\03 Lev°tico
+G:\Main - Vault\.trash\My Bible 2\04 N£meros
+G:\Main - Vault\.trash\My Bible 2\05 Deuteronomio
+G:\Main - Vault\.trash\My Bible 2\06 JosuÇ
+G:\Main - Vault\.trash\My Bible 2\07 Jueces
+G:\Main - Vault\.trash\My Bible 2\08 Rut
+G:\Main - Vault\.trash\My Bible 2\09 1 Samuel
+G:\Main - Vault\.trash\My Bible 2\10 2 Samuel
+G:\Main - Vault\.trash\My Bible 2\11 1 Reyes
+G:\Main - Vault\.trash\My Bible 2\12 2 Reyes
+G:\Main - Vault\.trash\My Bible 2\13 1 Cr¢nicas
+G:\Main - Vault\.trash\My Bible 2\14 2 Cr¢nicas
+G:\Main - Vault\.trash\My Bible 2\15 Esdras
+G:\Main - Vault\.trash\My Bible 2\16 Nehem°as
+G:\Main - Vault\.trash\My Bible 2\17 Ester
+G:\Main - Vault\.trash\My Bible 2\18 Job
+G:\Main - Vault\.trash\My Bible 2\19 Salmos
+G:\Main - Vault\.trash\My Bible 2\20 Proverbios
+G:\Main - Vault\.trash\My Bible 2\21 EclesiastÇs
+G:\Main - Vault\.trash\My Bible 2\22 Cantares
+G:\Main - Vault\.trash\My Bible 2\23 Isa°as
+G:\Main - Vault\.trash\My Bible 2\24 Jerem°as
+G:\Main - Vault\.trash\My Bible 2\25 Lamentaciones
+G:\Main - Vault\.trash\My Bible 2\26 Ezequiel
+G:\Main - Vault\.trash\My Bible 2\27 Daniel
+G:\Main - Vault\.trash\My Bible 2\28 Oseas
+G:\Main - Vault\.trash\My Bible 2\29 Joel
+G:\Main - Vault\.trash\My Bible 2\30 Am¢s
+G:\Main - Vault\.trash\My Bible 2\31 Abd°as
+G:\Main - Vault\.trash\My Bible 2\32 Jon†s
+G:\Main - Vault\.trash\My Bible 2\33 Miqueas
+G:\Main - Vault\.trash\My Bible 2\34 Nahum
+G:\Main - Vault\.trash\My Bible 2\35 Habacuc
+G:\Main - Vault\.trash\My Bible 2\36 Sofon°as
+G:\Main - Vault\.trash\My Bible 2\37 Hageo
+G:\Main - Vault\.trash\My Bible 2\38 Zacar°as
+G:\Main - Vault\.trash\My Bible 2\39 Malaqu°as
+G:\Main - Vault\.trash\My Bible 2\40 Mateo
+G:\Main - Vault\.trash\My Bible 2\41 Marcos
+G:\Main - Vault\.trash\My Bible 2\42 Lucas
+G:\Main - Vault\.trash\My Bible 2\43 Juan
+G:\Main - Vault\.trash\My Bible 2\44 Hechos
+G:\Main - Vault\.trash\My Bible 2\45 Romanos
+G:\Main - Vault\.trash\My Bible 2\46 1 Corintios
+G:\Main - Vault\.trash\My Bible 2\47 2 Corintios
+G:\Main - Vault\.trash\My Bible 2\48 G†latas
+G:\Main - Vault\.trash\My Bible 2\49 Efesios
+G:\Main - Vault\.trash\My Bible 2\50 Filipenses
+G:\Main - Vault\.trash\My Bible 2\51 Colosenses
+G:\Main - Vault\.trash\My Bible 2\52 1 Tesalonicenses
+G:\Main - Vault\.trash\My Bible 2\53 2 Tesalonicenses
+G:\Main - Vault\.trash\My Bible 2\54 1 Timoteo
+G:\Main - Vault\.trash\My Bible 2\55 2 Timoteo
+G:\Main - Vault\.trash\My Bible 2\56 Tito
+G:\Main - Vault\.trash\My Bible 2\57 Filem¢n
+G:\Main - Vault\.trash\My Bible 2\58 Hebreos
+G:\Main - Vault\.trash\My Bible 2\59 Santiago
+G:\Main - Vault\.trash\My Bible 2\60 1 Pedro
+G:\Main - Vault\.trash\My Bible 2\61 2 Pedro
+G:\Main - Vault\.trash\My Bible 2\62 1 Juan
+G:\Main - Vault\.trash\My Bible 2\63 2 Juan
+G:\Main - Vault\.trash\My Bible 2\64 3 Juan
+G:\Main - Vault\.trash\My Bible 2\65 Judas
+G:\Main - Vault\.trash\My Bible 2\66 Apocalipsis
+G:\Main - Vault\01_Recursos\Plantillas
+G:\Main - Vault\01_Recursos\Assets
+G:\Main - Vault\01_Recursos\Bible Study Kit (v1) Ingles
+G:\Main - Vault\01_Recursos\Biblia RV1960
+G:\Main - Vault\01_Recursos\Assets\Audio
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a
+G:\Main - Vault\01_Recursos\Assets\Citas biblicas
+G:\Main - Vault\01_Recursos\Assets\Imagenes
+G:\Main - Vault\01_Recursos\Assets\Video
+G:\Main - Vault\01_Recursos\Assets\Regero
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Apologetica
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Documentos
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Libros
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Reforma
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Roma
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Sociologia
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Historia
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Tradicion
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Apologetica\Eucaristia
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Apologetica\Presentaciones
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Libros\Ateismo
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Libros\Calvinismo
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Libros\Confesiones y catecismo
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Libros\Escatologia
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Libros\Eucaristia
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Libros\Historia Eclesial
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Libros\Teologia
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Reforma\md
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Reforma\Cofeciones
+G:\Main - Vault\01_Recursos\Assets\Bibliograf°a\Roma\Md
+G:\Main - Vault\01_Recursos\Bible Study Kit (v1) Ingles\__MACOSX
+G:\Main - Vault\01_Recursos\Biblia RV1960\1 - GÇnesis
+G:\Main - Vault\01_Recursos\Biblia RV1960\10 - 2 Samuel
+G:\Main - Vault\01_Recursos\Biblia RV1960\11 - 1 Reyes
+G:\Main - Vault\01_Recursos\Biblia RV1960\12 - 2 Reyes
+G:\Main - Vault\01_Recursos\Biblia RV1960\13 - 1 Cr¢nicas
+G:\Main - Vault\01_Recursos\Biblia RV1960\14 - 2 Cr¢nicas
+G:\Main - Vault\01_Recursos\Biblia RV1960\15 - Esdras
+G:\Main - Vault\01_Recursos\Biblia RV1960\16 - Nehem°as
+G:\Main - Vault\01_Recursos\Biblia RV1960\17 - Ester
+G:\Main - Vault\01_Recursos\Biblia RV1960\18 - Job
+G:\Main - Vault\01_Recursos\Biblia RV1960\19 - Salmos
+G:\Main - Vault\01_Recursos\Biblia RV1960\2 - êxodo
+G:\Main - Vault\01_Recursos\Biblia RV1960\20 - Proverbios
+G:\Main - Vault\01_Recursos\Biblia RV1960\21 - EclesiastÇs
+G:\Main - Vault\01_Recursos\Biblia RV1960\22 - Cantares
+G:\Main - Vault\01_Recursos\Biblia RV1960\23 - Isa°as
+G:\Main - Vault\01_Recursos\Biblia RV1960\24 - Jerem°as
+G:\Main - Vault\01_Recursos\Biblia RV1960\25 - Lamentaciones
+G:\Main - Vault\01_Recursos\Biblia RV1960\26 - Ezequiel
+G:\Main - Vault\01_Recursos\Biblia RV1960\27 - Daniel
+G:\Main - Vault\01_Recursos\Biblia RV1960\28 - Oseas
+G:\Main - Vault\01_Recursos\Biblia RV1960\29 - Joel
+G:\Main - Vault\01_Recursos\Biblia RV1960\3 - Lev°tico
+G:\Main - Vault\01_Recursos\Biblia RV1960\30 - Am¢s
+G:\Main - Vault\01_Recursos\Biblia RV1960\31 - Abd°as
+G:\Main - Vault\01_Recursos\Biblia RV1960\32 - Jon†s
+G:\Main - Vault\01_Recursos\Biblia RV1960\33 - Miqueas
+G:\Main - Vault\01_Recursos\Biblia RV1960\34 - Nah£m
+G:\Main - Vault\01_Recursos\Biblia RV1960\35 - Habacuc
+G:\Main - Vault\01_Recursos\Biblia RV1960\36 - Sofon°as
+G:\Main - Vault\01_Recursos\Biblia RV1960\37 - Hageo
+G:\Main - Vault\01_Recursos\Biblia RV1960\38 - Zacar°as
+G:\Main - Vault\01_Recursos\Biblia RV1960\39 - Malaqu°as
+G:\Main - Vault\01_Recursos\Biblia RV1960\4 - N£meros
+G:\Main - Vault\01_Recursos\Biblia RV1960\40 - Mateo
+G:\Main - Vault\01_Recursos\Biblia RV1960\41 - Marcos
+G:\Main - Vault\01_Recursos\Biblia RV1960\42 - Lucas
+G:\Main - Vault\01_Recursos\Biblia RV1960\43 - Juan
+G:\Main - Vault\01_Recursos\Biblia RV1960\44 - Hechos
+G:\Main - Vault\01_Recursos\Biblia RV1960\45 - Romanos
+G:\Main - Vault\01_Recursos\Biblia RV1960\46 - 1 Corintios
+G:\Main - Vault\01_Recursos\Biblia RV1960\47 - 2 Corintios
+G:\Main - Vault\01_Recursos\Biblia RV1960\48 - G†latas
+G:\Main - Vault\01_Recursos\Biblia RV1960\49 - Efesios
+G:\Main - Vault\01_Recursos\Biblia RV1960\5 - Deuteronomio
+G:\Main - Vault\01_Recursos\Biblia RV1960\50 - Filipenses
+G:\Main - Vault\01_Recursos\Biblia RV1960\51 - Colosenses
+G:\Main - Vault\01_Recursos\Biblia RV1960\52 - 1 Tesalonicenses
+G:\Main - Vault\01_Recursos\Biblia RV1960\53 - 2 Tesalonicenses
+G:\Main - Vault\01_Recursos\Biblia RV1960\54 - 1 Timoteo
+G:\Main - Vault\01_Recursos\Biblia RV1960\55 - 2 Timoteo
+G:\Main - Vault\01_Recursos\Biblia RV1960\56 - Tito
+G:\Main - Vault\01_Recursos\Biblia RV1960\57 - Filem¢n
+G:\Main - Vault\01_Recursos\Biblia RV1960\58 - Hebreos
+G:\Main - Vault\01_Recursos\Biblia RV1960\59 - Santiago
+G:\Main - Vault\01_Recursos\Biblia RV1960\6 - JosuÇ
+G:\Main - Vault\01_Recursos\Biblia RV1960\60 - 1 Pedro
+G:\Main - Vault\01_Recursos\Biblia RV1960\61 - 2 Pedro
+G:\Main - Vault\01_Recursos\Biblia RV1960\62 - 1 Juan
+G:\Main - Vault\01_Recursos\Biblia RV1960\63 - 2 Juan
+G:\Main - Vault\01_Recursos\Biblia RV1960\64 - 3 Juan
+G:\Main - Vault\01_Recursos\Biblia RV1960\65 - Judas
+G:\Main - Vault\01_Recursos\Biblia RV1960\66 - Apocalipsis
+G:\Main - Vault\01_Recursos\Biblia RV1960\7 - Jueces
+G:\Main - Vault\01_Recursos\Biblia RV1960\8 - Rut
+G:\Main - Vault\01_Recursos\Biblia RV1960\9 - 1 Samuel
+G:\Main - Vault\02_Proyectos\Estudio
+G:\Main - Vault\02_Proyectos\Chamba
+G:\Main - Vault\02_Proyectos\Estudio\Biblia
+G:\Main - Vault\02_Proyectos\Estudio\English
+G:\Main - Vault\02_Proyectos\Estudio\Griego
+G:\Main - Vault\02_Proyectos\Estudio\Obsidian
+G:\Main - Vault\02_Proyectos\Estudio\Teolog°a
+G:\Main - Vault\02_Proyectos\Estudio\Terminolog°a
+G:\Main - Vault\02_Proyectos\Estudio\Reforama - Apologetica
+G:\Main - Vault\02_Proyectos\Estudio\Variados - Libros y Docs
+G:\Main - Vault\02_Proyectos\Estudio\Biblia\Estudios
+G:\Main - Vault\02_Proyectos\Estudio\Biblia\Libros
+G:\Main - Vault\02_Proyectos\Estudio\Biblia\Preguntas y comentarios
+G:\Main - Vault\02_Proyectos\Estudio\Biblia\Libros\G†latas
+G:\Main - Vault\02_Proyectos\Estudio\English\A aprender
+G:\Main - Vault\02_Proyectos\Estudio\Teolog°a\Apologetica
+G:\Main - Vault\02_Proyectos\Estudio\Teolog°a\Sistem†tica
+G:\Main - Vault\02_Proyectos\Estudio\Teolog°a\Apologetica\El papismo
+G:\Main - Vault\02_Proyectos\Estudio\Terminolog°a\Adicciones o Psicolog°a
+G:\Main - Vault\02_Proyectos\Estudio\Terminolog°a\Conceptos
+G:\Main - Vault\02_Proyectos\Estudio\Terminolog°a\Falacias
+G:\Main - Vault\02_Proyectos\Chamba\Edici¢n
+G:\Main - Vault\02_Proyectos\Chamba\Temas a predicar
+G:\Main - Vault\02_Proyectos\Chamba\Edici¢n\Shorts
+G:\Main - Vault\02_Proyectos\Chamba\Edici¢n\Shorts\ApologÇtica y Comentarios
+G:\Main - Vault\02_Proyectos\Chamba\Edici¢n\Shorts\Conceptos Teol¢gicos
+G:\Main - Vault\02_Proyectos\Chamba\Edici¢n\Shorts\Curiosidades Hist¢ricas
+G:\Main - Vault\02_Proyectos\Chamba\Edici¢n\Shorts\ExÇgesis B°blica
+G:\Main - Vault\02_Proyectos\Chamba\Edici¢n\Shorts\Notas y Comentarios
+G:\Main - Vault\02_Proyectos\Chamba\Edici¢n\Shorts\VS Las herej°as

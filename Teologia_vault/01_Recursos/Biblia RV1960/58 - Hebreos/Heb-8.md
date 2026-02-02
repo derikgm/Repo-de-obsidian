@@ -1,0 +1,48 @@
+# Hebreos 8
+
+[[Heb-7 | ← Hebreos 7]] | [[Hebreos]] | [[Heb-9 | Hebreos 9 →]] 
+
+---
+
+###### v1
+Ahora bien, el punto principal de lo que venimos diciendo es que tenemos tal sumo sacerdote, el cual se sentó a la diestra del trono de la Majestad en los cielos,
+
+###### v2
+ministro del santuario, y de aquel verdadero tabernáculo que levantó el Señor, y no el hombre.
+
+###### v3
+Porque todo sumo sacerdote está constituido para presentar ofrendas y sacrificios; por lo cual es necesario que también éste tenga algo que ofrecer.
+
+###### v4
+Así que, si estuviese sobre la tierra, ni siquiera sería sacerdote, habiendo aún sacerdotes que presentan las ofrendas según la ley;
+
+###### v5
+los cuales sirven a lo que es figura y sombra de las cosas celestiales, como se le advirtió a Moisés cuando iba a erigir el tabernáculo, diciéndole: Mira, haz todas las cosas conforme al modelo que se te ha mostrado en el monte.
+
+###### v6
+Pero ahora tanto mejor ministerio es el suyo, cuanto es mediador de un mejor pacto, establecido sobre mejores promesas.
+
+###### v7
+Porque si aquel primero hubiera sido sin defecto, ciertamente no se hubiera procurado lugar para el segundo.
+
+###### v8
+Porque reprendiéndolos dice: He aquí vienen días, dice el Señor, En que estableceré con la casa de Israel y la casa de Judá un nuevo pacto;
+
+###### v9
+No como el pacto que hice con sus padres El día que los tomé de la mano para sacarlos de la tierra de Egipto; Porque ellos no permanecieron en mi pacto, Y yo me desentendí de ellos, dice el Señor.
+
+###### v10
+Por lo cual, este es el pacto que haré con la casa de Israel Después de aquellos días, dice el Señor: Pondré mis leyes en la mente de ellos, Y sobre su corazón las escribiré; Y seré a ellos por Dios, Y ellos me serán a mí por pueblo;
+
+###### v11
+Y ninguno enseñará a su prójimo, Ni ninguno a su hermano, diciendo: Conoce al Señor; Porque todos me conocerán, Desde el menor hasta el mayor de ellos.
+
+###### v12
+Porque seré propicio a sus injusticias, Y nunca más me acordaré de sus pecados y de sus iniquidades.
+
+###### v13
+Al decir: Nuevo pacto, ha dado por viejo al primero; y lo que se da por viejo y se envejece, está próximo a desaparecer.
+
+---
+
+[[Heb-7 | ← Hebreos 7]] | [[Hebreos]] | [[Heb-9 | Hebreos 9 →]] 
